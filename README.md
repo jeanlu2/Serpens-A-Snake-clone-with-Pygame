@@ -2,6 +2,9 @@
 
 A classic Snake game implemented in Python using Pygame.
 
+<img width="1377" height="863" alt="Screenshot 2026-12-09 123055" src="https://github.com/user-attachments/assets/4f306ef5-6e84-44ac-b255-183d18609c9d" />
+https://www.youtube.com/watch?v=oufazyJNLdE
+
 ## Features
 
 - Snake movement and collision detection.
